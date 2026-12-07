@@ -1,5 +1,5 @@
 {
-  "file_count": 1749,
+  "file_count": 1755,
   "files": {
     "fio/1.0/all/source/fio-1.0.tar.gz": {
       "arch": "all",
@@ -4191,6 +4191,72 @@
       "tool": "nexttrace-tiny",
       "type": "binary",
       "version": "v1.7.6"
+    },
+    "nexttrace-tiny/v1.7.7/freebsd-amd64/binary/nexttrace-tiny_freebsd_amd64": {
+      "arch": "amd64",
+      "fetched_at": "2026-12-07T11:51:42Z",
+      "platform": "freebsd",
+      "sha256": "33fd7c73d07ae552cb513e665e5e17cb91f7debd25a5f8824b8fbe5402e470d1",
+      "size": 14741674,
+      "source": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_freebsd_amd64",
+      "tool": "nexttrace-tiny",
+      "type": "binary",
+      "version": "v1.7.7"
+    },
+    "nexttrace-tiny/v1.7.7/freebsd-arm64/binary/nexttrace-tiny_freebsd_arm64": {
+      "arch": "arm64",
+      "fetched_at": "2026-12-07T11:51:43Z",
+      "platform": "freebsd",
+      "sha256": "e0bdf09fc8474674a99920025ba5fa8262c79455a467380d32e0a865dae401a6",
+      "size": 13697194,
+      "source": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_freebsd_arm64",
+      "tool": "nexttrace-tiny",
+      "type": "binary",
+      "version": "v1.7.7"
+    },
+    "nexttrace-tiny/v1.7.7/linux-amd64/binary/nexttrace-tiny_linux_amd64": {
+      "arch": "amd64",
+      "fetched_at": "2026-12-07T11:51:43Z",
+      "platform": "linux",
+      "sha256": "2393463421e154f1f28c193d8108941d07783e941e69a2e950cca37f5b18df25",
+      "size": 5640008,
+      "source": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_amd64",
+      "tool": "nexttrace-tiny",
+      "type": "binary",
+      "version": "v1.7.7"
+    },
+    "nexttrace-tiny/v1.7.7/linux-arm64/binary/nexttrace-tiny_linux_arm64": {
+      "arch": "arm64",
+      "fetched_at": "2026-12-07T11:51:43Z",
+      "platform": "linux",
+      "sha256": "dd79d0147cce68e607ea77054e02c8d5de472fc86d8bb6be5fa5e1e32356eb69",
+      "size": 5119248,
+      "source": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_arm64",
+      "tool": "nexttrace-tiny",
+      "type": "binary",
+      "version": "v1.7.7"
+    },
+    "nexttrace-tiny/v1.7.7/linux-ppc64le/binary/nexttrace-tiny_linux_ppc64le": {
+      "arch": "ppc64le",
+      "fetched_at": "2026-12-07T11:51:44Z",
+      "platform": "linux",
+      "sha256": "2ec0eb2c4c65a142f365d5b20d549820a600f92fd03446179f362a4db947fe11",
+      "size": 14418080,
+      "source": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_ppc64le",
+      "tool": "nexttrace-tiny",
+      "type": "binary",
+      "version": "v1.7.7"
+    },
+    "nexttrace-tiny/v1.7.7/linux-s390x/binary/nexttrace-tiny_linux_s390x": {
+      "arch": "s390x",
+      "fetched_at": "2026-12-07T11:51:45Z",
+      "platform": "linux",
+      "sha256": "543d07d5e7d580c715a42710562c03bc2f38a17889ab6f5feede4aa54955d283",
+      "size": 15073440,
+      "source": "https://github.com/nxtrace/NTrace-core/releases/download/v1.7.7/nexttrace-tiny_linux_s390x",
+      "tool": "nexttrace-tiny",
+      "type": "binary",
+      "version": "v1.7.7"
     },
     "npb/2.3/all/source/NPB2.3.tar.gz": {
       "arch": "all",
@@ -19241,6 +19307,6 @@
       "version": "zstd-0.4.2"
     }
   },
-  "generated_at": "2026-12-06T10:34:41Z",
+  "generated_at": "2026-12-07T11:51:45Z",
   "schema": "ecs-tools.index/v1"
 }
